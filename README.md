@@ -1,6 +1,7 @@
 # RomDoc
 
-Multilingual telemedicina,  healthcare directory and appointment platform for Romania.
+Multilingual telemedicine,  healthcare directory and appointment platform in English and Romanian.
+( Zocdoc alternative )
 
 Tech Stack:
 - Next.js
